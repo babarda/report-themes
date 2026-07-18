@@ -363,6 +363,9 @@ def thmx(theme_xml):
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:
         for name, content in members:
             info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            # ZipInfo stamps the running OS by default, which breaks
+            # byte-determinism across platforms; pin it.
+            info.create_system = 0
             z.writestr(info, content.encode("utf-8"))
     return buf.getvalue()
 
