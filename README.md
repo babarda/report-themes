@@ -7,7 +7,7 @@ Sixteen matching report themes for Power BI, Excel, matplotlib, plotly, Vega-Lit
 | ![AGRAW](assets/hero-agraw.png) | ![LOGOS](assets/hero-logos.png) |
 | ![SENTINEL](assets/hero-sentinel.png) | ![MIZAN](assets/hero-mizan.png) |
 
-One chart, one dataset, four of the sixteen themes. Each panel is matplotlib loading the shipped `.mplstyle`, nothing hand-styled.
+Four of the sixteen themes, each doing its day job: a board-pack cost bridge, a progress S-curve, a control-room feed, a balance readout. Every panel is matplotlib loading the shipped `.mplstyle`, and every color is one of the theme's named roles.
 
 Made for analysts, engineers, and project people who ship reports every week and would rather not design them from scratch.
 
