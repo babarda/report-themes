@@ -4,10 +4,11 @@ Sixteen matching report themes for Power BI, Excel, matplotlib, plotly, Vega-Lit
 
 | | |
 |---|---|
-| ![AGRAW](assets/hero-agraw.png) | ![LOGOS](assets/hero-logos.png) |
-| ![SENTINEL](assets/hero-sentinel.png) | ![MIZAN](assets/hero-mizan.png) |
+| ![AGRAW cost bridge](assets/hero-agraw.png) | ![KATA S-curve](assets/hero-kata.png) |
+| ![LOGOS scatter with fit](assets/hero-logos.png) | ![SHILPA heatmap](assets/hero-shilpa.png) |
+| ![MIZAN balance readout](assets/hero-mizan.png) | ![SENTINEL control feed](assets/hero-sentinel.png) |
 
-Four of the sixteen themes, each doing its day job: a board-pack cost bridge, a progress S-curve, a control-room feed, a balance readout. Every panel is matplotlib loading the shipped `.mplstyle`, and every color is one of the theme's named roles.
+Six of the sixteen themes, each doing its day job: a board-pack cost bridge, a progress S-curve, an analyst's scatter, a technical heatmap, a balance readout, and one control-room feed for the dark-mode crowd. Every panel is matplotlib loading the shipped `.mplstyle`, and every color is one of the theme's named roles.
 
 Made for analysts, engineers, and project people who ship reports every week and would rather not design them from scratch.
 
@@ -66,6 +67,12 @@ vegaEmbed(el, spec, { config: await (await fetch("themes/vega-lite/agraw.json"))
 | **TELOS** | ![TELOS](assets/strips/telos.svg) | results decks, due-diligence readouts |
 
 Each strip shows the categorical cycle first, then the neutrals (background, ink, body text, hairlines, gridlines).
+
+| | | |
+|---|---|---|
+| ![NOROSHI KPI bullets](assets/hero-noroshi.png) | ![ABRID slope](assets/hero-abrid.png) | ![EVIDENTIA dumbbell](assets/hero-evidentia.png) |
+
+Three more, same rule: NOROSHI flags two KPIs behind target, ABRID slopes rail past road, EVIDENTIA proves the cycle-time cut site by site.
 
 ## What is inside a theme
 
