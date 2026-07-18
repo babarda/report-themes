@@ -1,0 +1,18 @@
+/* LEX (DL-06) - Everything must be traceable.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-ink: #1A1A1A;
+  --theme-body: #333333;
+  --theme-hairline: #B9B9B9;
+  --theme-gridline: #CCCCCC;
+  --theme-primary: #7A1F1F;
+  --theme-muted: #B9B9B9;
+  --theme-positive: #333333;
+  --theme-negative: #7A1F1F;
+  --theme-series-1: #7A1F1F;
+  --theme-series-2: #B9B9B9;
+  --theme-series-3: #333333;
+  --theme-font-display: Georgia, serif;
+  --theme-font-body: Georgia, serif;
+}

@@ -1,0 +1,23 @@
+/* MIZAN (DL-13) - Balance creates clarity.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #F7EFE3;
+  --theme-panel: #F1E5D3;
+  --theme-ink: #31261D;
+  --theme-body: #4E4237;
+  --theme-hairline: #DCCFB6;
+  --theme-gridline: #E5D9C2;
+  --theme-primary: #C4572E;
+  --theme-muted: #C9BBA4;
+  --theme-positive: #3D5A46;
+  --theme-negative: #7A3B1E;
+  --theme-indigo: #31486E;
+  --theme-series-1: #C4572E;
+  --theme-series-2: #C9BBA4;
+  --theme-series-3: #DCCFB6;
+  --theme-series-4: #3D5A46;
+  --theme-series-5: #7A3B1E;
+  --theme-series-6: #31486E;
+  --theme-font-display: 'EB Garamond', Georgia, serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

@@ -1,0 +1,145 @@
+{
+  "name": "NOROSHI",
+  "dataColors": [
+    "#D63A2F",
+    "#94A3B8",
+    "#E2E8F0",
+    "#1F7A4D",
+    "#B45309"
+  ],
+  "foreground": "#0F172A",
+  "background": "#FFFFFF",
+  "tableAccent": "#D63A2F",
+  "good": "#1F7A4D",
+  "bad": "#D63A2F",
+  "neutral": "#B45309",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI",
+      "color": "#0F172A",
+      "fontSize": 28
+    },
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#0F172A",
+      "fontSize": 14
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "color": "#0F172A",
+      "fontSize": 12
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#475569",
+      "fontSize": 10
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#E2E8F0"
+              }
+            }
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#0F172A"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "alignment": "left"
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#475569"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#475569"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#475569"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E2E8F0"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#475569"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#475569"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E2E8F0"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#475569"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# SUTRA (DL-11) - Complexity distilled.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: FFFFFF
+savefig.facecolor: FFFFFF
+axes.facecolor: FFFFFF
+text.color: 1F3864
+axes.titlecolor: 1F3864
+axes.labelcolor: 262626
+axes.edgecolor: 8EAADB
+axes.linewidth: 1.0
+xtick.color: 262626
+ytick.color: 262626
+axes.grid: True
+axes.axisbelow: True
+grid.color: C9D6EE
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['1F3864', 'A9BBD9', '8EAADB', '2E6E4E', '9E2B25'])
+font.family: serif
+font.serif: Cambria, Georgia, DejaVu Serif
+legend.frameon: False

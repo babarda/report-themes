@@ -1,0 +1,22 @@
+# ATLAS (DL-09) - Always know where you are.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: F4EFE6
+savefig.facecolor: F4EFE6
+axes.facecolor: F4EFE6
+text.color: 2B3A42
+axes.titlecolor: 2B3A42
+axes.labelcolor: 4A5860
+axes.edgecolor: CDC3AE
+axes.linewidth: 1.0
+xtick.color: 4A5860
+ytick.color: 4A5860
+axes.grid: True
+axes.axisbelow: True
+grid.color: E3DCCB
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['0F766E', 'B9AE9C', 'CDC3AE', '2E6E4E', 'C2410C', 'D7E4E8'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

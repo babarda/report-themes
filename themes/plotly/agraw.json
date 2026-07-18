@@ -1,0 +1,82 @@
+{
+  "layout": {
+    "colorway": [
+      "#008080",
+      "#C9C6BF",
+      "#D8D5CE",
+      "#2E6E4E",
+      "#8B1E1E"
+    ],
+    "paper_bgcolor": "#FFFFFF",
+    "plot_bgcolor": "#FFFFFF",
+    "font": {
+      "family": "'Segoe UI', Arial, sans-serif",
+      "color": "#3D3D3D"
+    },
+    "title": {
+      "font": {
+        "family": "'EB Garamond', Georgia, serif",
+        "color": "#1A1A1A"
+      }
+    },
+    "xaxis": {
+      "gridcolor": "#EFEDE8",
+      "linecolor": "#D8D5CE",
+      "zerolinecolor": "#D8D5CE",
+      "tickcolor": "#D8D5CE",
+      "tickfont": {
+        "color": "#3D3D3D"
+      },
+      "title": {
+        "font": {
+          "color": "#3D3D3D"
+        }
+      }
+    },
+    "yaxis": {
+      "gridcolor": "#EFEDE8",
+      "linecolor": "#D8D5CE",
+      "zerolinecolor": "#D8D5CE",
+      "tickcolor": "#D8D5CE",
+      "tickfont": {
+        "color": "#3D3D3D"
+      },
+      "title": {
+        "font": {
+          "color": "#3D3D3D"
+        }
+      }
+    },
+    "legend": {
+      "font": {
+        "color": "#3D3D3D"
+      }
+    },
+    "colorscale": {
+      "sequential": [
+        [
+          0,
+          "#FFFFFF"
+        ],
+        [
+          1,
+          "#008080"
+        ]
+      ],
+      "diverging": [
+        [
+          0,
+          "#8B1E1E"
+        ],
+        [
+          0.5,
+          "#FFFFFF"
+        ],
+        [
+          1,
+          "#2E6E4E"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="554" height="46" viewBox="0 0 554 46">
+<rect width="554" height="46" fill="#101418"/>
+<rect x="0.5" y="0.5" width="553" height="45" fill="none" stroke="#2A323A"/>
+<text x="12" y="21" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">SENTINEL</text>
+<text x="12" y="36" font-family="'Segoe UI',Arial,sans-serif" font-size="9" fill="#9FB0BE">DL-08</text>
+<rect x="168" y="8" width="30" height="30" fill="#F0B429" stroke="#2A323A" stroke-width="0.5"><title>primary #F0B429</title></rect>
+<rect x="202" y="8" width="30" height="30" fill="#5C6B78" stroke="#2A323A" stroke-width="0.5"><title>muted #5C6B78</title></rect>
+<rect x="236" y="8" width="30" height="30" fill="#9FB0BE" stroke="#2A323A" stroke-width="0.5"><title>body #9FB0BE</title></rect>
+<rect x="270" y="8" width="30" height="30" fill="#3FB68B" stroke="#2A323A" stroke-width="0.5"><title>positive #3FB68B</title></rect>
+<rect x="304" y="8" width="30" height="30" fill="#E5534B" stroke="#2A323A" stroke-width="0.5"><title>negative #E5534B</title></rect>
+<rect x="338" y="8" width="30" height="30" fill="#58A6FF" stroke="#2A323A" stroke-width="0.5"><title>info #58A6FF</title></rect>
+<rect x="380" y="8" width="30" height="30" fill="#101418" stroke="#2A323A" stroke-width="0.5"><title>background #101418</title></rect>
+<rect x="414" y="8" width="30" height="30" fill="#1A2026" stroke="#2A323A" stroke-width="0.5"><title>panel #1A2026</title></rect>
+<rect x="448" y="8" width="30" height="30" fill="#E6EDF3" stroke="#2A323A" stroke-width="0.5"><title>ink #E6EDF3</title></rect>
+<rect x="482" y="8" width="30" height="30" fill="#2A323A" stroke="#2A323A" stroke-width="0.5"><title>hairline #2A323A</title></rect>
+<rect x="516" y="8" width="30" height="30" fill="#2A323A" stroke="#2A323A" stroke-width="0.5"><title>hairline #2A323A</title></rect>
+</svg>

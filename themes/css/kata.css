@@ -1,0 +1,26 @@
+/* KATA (DL-02) - Perfect through repetition.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-panel: #F7FAFA;
+  --theme-ink: #222222;
+  --theme-body: #555555;
+  --theme-hairline: #E2E8E8;
+  --theme-gridline: #EAEAEA;
+  --theme-primary: #008080;
+  --theme-primarydark: #005F5F;
+  --theme-muted: #B7DCDC;
+  --theme-benchmark: #AAAAAA;
+  --theme-positive: #339966;
+  --theme-negative: #D63A2F;
+  --theme-warning: #E08A00;
+  --theme-series-1: #008080;
+  --theme-series-2: #005F5F;
+  --theme-series-3: #B7DCDC;
+  --theme-series-4: #AAAAAA;
+  --theme-series-5: #339966;
+  --theme-series-6: #D63A2F;
+  --theme-series-7: #E08A00;
+  --theme-font-display: 'Rethink Sans', 'Segoe UI', sans-serif;
+  --theme-font-body: 'Poppins', 'Segoe UI', sans-serif;
+}

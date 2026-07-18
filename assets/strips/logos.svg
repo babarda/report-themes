@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="46" viewBox="0 0 418 46">
+<rect width="418" height="46" fill="#FDF4EA"/>
+<rect x="0.5" y="0.5" width="417" height="45" fill="none" stroke="#E8E0D4"/>
+<text x="12" y="21" font-family="'Oswald','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="600" fill="#262A33">LOGOS</text>
+<text x="12" y="36" font-family="'Segoe UI',Arial,sans-serif" font-size="9" fill="#4A4E57">DL-03</text>
+<rect x="168" y="8" width="30" height="30" fill="#9E2B25" stroke="#E8E0D4" stroke-width="0.5"><title>primary #9E2B25</title></rect>
+<rect x="202" y="8" width="30" height="30" fill="#B8B2A7" stroke="#E8E0D4" stroke-width="0.5"><title>muted #B8B2A7</title></rect>
+<rect x="236" y="8" width="30" height="30" fill="#E8E0D4" stroke="#E8E0D4" stroke-width="0.5"><title>hairline #E8E0D4</title></rect>
+<rect x="270" y="8" width="30" height="30" fill="#2E6E4E" stroke="#E8E0D4" stroke-width="0.5"><title>positive #2E6E4E</title></rect>
+<rect x="312" y="8" width="30" height="30" fill="#FDF4EA" stroke="#E8E0D4" stroke-width="0.5"><title>background #FDF4EA</title></rect>
+<rect x="346" y="8" width="30" height="30" fill="#262A33" stroke="#E8E0D4" stroke-width="0.5"><title>ink #262A33</title></rect>
+<rect x="380" y="8" width="30" height="30" fill="#4A4E57" stroke="#E8E0D4" stroke-width="0.5"><title>body #4A4E57</title></rect>
+</svg>

@@ -1,0 +1,145 @@
+{
+  "name": "EVIDENTIA",
+  "dataColors": [
+    "#2251FF",
+    "#A9B4C0",
+    "#6E7E8E",
+    "#2E6E4E",
+    "#9E2B25"
+  ],
+  "foreground": "#0B1F35",
+  "background": "#FFFFFF",
+  "tableAccent": "#2251FF",
+  "good": "#2E6E4E",
+  "bad": "#9E2B25",
+  "neutral": "#A9B4C0",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Georgia",
+      "color": "#0B1F35",
+      "fontSize": 28
+    },
+    "title": {
+      "fontFace": "Georgia",
+      "color": "#0B1F35",
+      "fontSize": 14
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "color": "#0B1F35",
+      "fontSize": 12
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#3C4A5A",
+      "fontSize": 10
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#C7D0D9"
+              }
+            }
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#0B1F35"
+              }
+            },
+            "fontFamily": "Georgia",
+            "alignment": "left"
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#3C4A5A"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#3C4A5A"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#3C4A5A"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E3E8ED"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#3C4A5A"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#3C4A5A"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E3E8ED"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#3C4A5A"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

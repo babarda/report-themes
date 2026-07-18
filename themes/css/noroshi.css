@@ -1,0 +1,21 @@
+/* NOROSHI (DL-12) - Signal only what matters.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-ink: #0F172A;
+  --theme-body: #475569;
+  --theme-hairline: #E2E8F0;
+  --theme-gridline: #E2E8F0;
+  --theme-primary: #D63A2F;
+  --theme-muted: #94A3B8;
+  --theme-positive: #1F7A4D;
+  --theme-negative: #D63A2F;
+  --theme-warning: #B45309;
+  --theme-series-1: #D63A2F;
+  --theme-series-2: #94A3B8;
+  --theme-series-3: #E2E8F0;
+  --theme-series-4: #1F7A4D;
+  --theme-series-5: #B45309;
+  --theme-font-display: 'Segoe UI', Arial, sans-serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

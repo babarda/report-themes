@@ -1,0 +1,21 @@
+/* AGRAW (DL-01) - Lead with wisdom.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-panel: #FAFAF7;
+  --theme-ink: #1A1A1A;
+  --theme-body: #3D3D3D;
+  --theme-hairline: #D8D5CE;
+  --theme-gridline: #EFEDE8;
+  --theme-primary: #008080;
+  --theme-muted: #C9C6BF;
+  --theme-positive: #2E6E4E;
+  --theme-negative: #8B1E1E;
+  --theme-series-1: #008080;
+  --theme-series-2: #C9C6BF;
+  --theme-series-3: #D8D5CE;
+  --theme-series-4: #2E6E4E;
+  --theme-series-5: #8B1E1E;
+  --theme-font-display: 'EB Garamond', Georgia, serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

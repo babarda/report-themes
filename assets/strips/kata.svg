@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="622" height="46" viewBox="0 0 622 46">
+<rect width="622" height="46" fill="#FFFFFF"/>
+<rect x="0.5" y="0.5" width="621" height="45" fill="none" stroke="#E2E8E8"/>
+<text x="12" y="21" font-family="'Rethink Sans','Segoe UI',sans-serif" font-size="15" font-weight="600" fill="#222222">KATA</text>
+<text x="12" y="36" font-family="'Poppins','Segoe UI',sans-serif" font-size="9" fill="#555555">DL-02</text>
+<rect x="168" y="8" width="30" height="30" fill="#008080" stroke="#E2E8E8" stroke-width="0.5"><title>primary #008080</title></rect>
+<rect x="202" y="8" width="30" height="30" fill="#005F5F" stroke="#E2E8E8" stroke-width="0.5"><title>primaryDark #005F5F</title></rect>
+<rect x="236" y="8" width="30" height="30" fill="#B7DCDC" stroke="#E2E8E8" stroke-width="0.5"><title>muted #B7DCDC</title></rect>
+<rect x="270" y="8" width="30" height="30" fill="#AAAAAA" stroke="#E2E8E8" stroke-width="0.5"><title>benchmark #AAAAAA</title></rect>
+<rect x="304" y="8" width="30" height="30" fill="#339966" stroke="#E2E8E8" stroke-width="0.5"><title>positive #339966</title></rect>
+<rect x="338" y="8" width="30" height="30" fill="#D63A2F" stroke="#E2E8E8" stroke-width="0.5"><title>negative #D63A2F</title></rect>
+<rect x="372" y="8" width="30" height="30" fill="#E08A00" stroke="#E2E8E8" stroke-width="0.5"><title>warning #E08A00</title></rect>
+<rect x="414" y="8" width="30" height="30" fill="#FFFFFF" stroke="#E2E8E8" stroke-width="0.5"><title>background #FFFFFF</title></rect>
+<rect x="448" y="8" width="30" height="30" fill="#F7FAFA" stroke="#E2E8E8" stroke-width="0.5"><title>panel #F7FAFA</title></rect>
+<rect x="482" y="8" width="30" height="30" fill="#222222" stroke="#E2E8E8" stroke-width="0.5"><title>ink #222222</title></rect>
+<rect x="516" y="8" width="30" height="30" fill="#555555" stroke="#E2E8E8" stroke-width="0.5"><title>body #555555</title></rect>
+<rect x="550" y="8" width="30" height="30" fill="#E2E8E8" stroke="#E2E8E8" stroke-width="0.5"><title>hairline #E2E8E8</title></rect>
+<rect x="584" y="8" width="30" height="30" fill="#EAEAEA" stroke="#E2E8E8" stroke-width="0.5"><title>gridline #EAEAEA</title></rect>
+</svg>

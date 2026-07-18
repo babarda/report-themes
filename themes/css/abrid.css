@@ -1,0 +1,19 @@
+/* ABRID (DL-15) - Everything is connected.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-ink: #0E3A2C;
+  --theme-body: #3E4C46;
+  --theme-hairline: #C9D2CC;
+  --theme-gridline: #E5E7E2;
+  --theme-primary: #197A56;
+  --theme-muted: #A7C4B5;
+  --theme-positive: #197A56;
+  --theme-negative: #9E2B25;
+  --theme-series-1: #197A56;
+  --theme-series-2: #A7C4B5;
+  --theme-series-3: #C9D2CC;
+  --theme-series-4: #9E2B25;
+  --theme-font-display: 'Segoe UI', Arial, sans-serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

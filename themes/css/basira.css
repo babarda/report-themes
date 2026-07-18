@@ -1,0 +1,21 @@
+/* BASIRA (DL-10) - Look deeper than sight.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #0B0B0B;
+  --theme-panel: #1C1F22;
+  --theme-ink: #FFFFFF;
+  --theme-body: #D9D9D9;
+  --theme-hairline: #3A3F44;
+  --theme-gridline: #3A3F44;
+  --theme-primary: #F0B429;
+  --theme-muted: #8A9096;
+  --theme-positive: #3FB68B;
+  --theme-negative: #E5534B;
+  --theme-series-1: #F0B429;
+  --theme-series-2: #8A9096;
+  --theme-series-3: #3A3F44;
+  --theme-series-4: #3FB68B;
+  --theme-series-5: #E5534B;
+  --theme-font-display: 'Segoe UI', Arial, sans-serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

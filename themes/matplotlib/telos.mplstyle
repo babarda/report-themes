@@ -1,0 +1,22 @@
+# TELOS (DL-16) - Every page serves a purpose.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: FFFFFF
+savefig.facecolor: FFFFFF
+axes.facecolor: FFFFFF
+text.color: 1A1A1A
+axes.titlecolor: 1A1A1A
+axes.labelcolor: 444444
+axes.edgecolor: D9D6D2
+axes.linewidth: 1.0
+xtick.color: 444444
+ytick.color: 444444
+axes.grid: True
+axes.axisbelow: True
+grid.color: E8E6E2
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['C4001A', 'B5B1AB', '8C8880', '2E6E4E'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

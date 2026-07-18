@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="486" height="46" viewBox="0 0 486 46">
+<rect width="486" height="46" fill="#0B0B0B"/>
+<rect x="0.5" y="0.5" width="485" height="45" fill="none" stroke="#3A3F44"/>
+<text x="12" y="21" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">BASIRA</text>
+<text x="12" y="36" font-family="'Segoe UI',Arial,sans-serif" font-size="9" fill="#D9D9D9">DL-10</text>
+<rect x="168" y="8" width="30" height="30" fill="#F0B429" stroke="#3A3F44" stroke-width="0.5"><title>primary #F0B429</title></rect>
+<rect x="202" y="8" width="30" height="30" fill="#8A9096" stroke="#3A3F44" stroke-width="0.5"><title>muted #8A9096</title></rect>
+<rect x="236" y="8" width="30" height="30" fill="#3A3F44" stroke="#3A3F44" stroke-width="0.5"><title>hairline #3A3F44</title></rect>
+<rect x="270" y="8" width="30" height="30" fill="#3FB68B" stroke="#3A3F44" stroke-width="0.5"><title>positive #3FB68B</title></rect>
+<rect x="304" y="8" width="30" height="30" fill="#E5534B" stroke="#3A3F44" stroke-width="0.5"><title>negative #E5534B</title></rect>
+<rect x="346" y="8" width="30" height="30" fill="#0B0B0B" stroke="#3A3F44" stroke-width="0.5"><title>background #0B0B0B</title></rect>
+<rect x="380" y="8" width="30" height="30" fill="#1C1F22" stroke="#3A3F44" stroke-width="0.5"><title>panel #1C1F22</title></rect>
+<rect x="414" y="8" width="30" height="30" fill="#FFFFFF" stroke="#3A3F44" stroke-width="0.5"><title>ink #FFFFFF</title></rect>
+<rect x="448" y="8" width="30" height="30" fill="#D9D9D9" stroke="#3A3F44" stroke-width="0.5"><title>body #D9D9D9</title></rect>
+</svg>

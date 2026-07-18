@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="46" viewBox="0 0 384 46">
+<rect width="384" height="46" fill="#FFFFFF"/>
+<rect x="0.5" y="0.5" width="383" height="45" fill="none" stroke="#B9B9B9"/>
+<text x="12" y="21" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#1A1A1A">LEX</text>
+<text x="12" y="36" font-family="Georgia,serif" font-size="9" fill="#333333">DL-06</text>
+<rect x="168" y="8" width="30" height="30" fill="#7A1F1F" stroke="#B9B9B9" stroke-width="0.5"><title>primary #7A1F1F</title></rect>
+<rect x="202" y="8" width="30" height="30" fill="#B9B9B9" stroke="#B9B9B9" stroke-width="0.5"><title>hairline #B9B9B9</title></rect>
+<rect x="236" y="8" width="30" height="30" fill="#333333" stroke="#B9B9B9" stroke-width="0.5"><title>body #333333</title></rect>
+<rect x="278" y="8" width="30" height="30" fill="#FFFFFF" stroke="#B9B9B9" stroke-width="0.5"><title>background #FFFFFF</title></rect>
+<rect x="312" y="8" width="30" height="30" fill="#1A1A1A" stroke="#B9B9B9" stroke-width="0.5"><title>ink #1A1A1A</title></rect>
+<rect x="346" y="8" width="30" height="30" fill="#CCCCCC" stroke="#B9B9B9" stroke-width="0.5"><title>gridline #CCCCCC</title></rect>
+</svg>

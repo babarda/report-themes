@@ -1,0 +1,21 @@
+/* EVIDENTIA (DL-14) - Proof over persuasion.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-ink: #0B1F35;
+  --theme-body: #3C4A5A;
+  --theme-hairline: #C7D0D9;
+  --theme-gridline: #E3E8ED;
+  --theme-primary: #2251FF;
+  --theme-muted: #A9B4C0;
+  --theme-benchmark: #6E7E8E;
+  --theme-positive: #2E6E4E;
+  --theme-negative: #9E2B25;
+  --theme-series-1: #2251FF;
+  --theme-series-2: #A9B4C0;
+  --theme-series-3: #6E7E8E;
+  --theme-series-4: #2E6E4E;
+  --theme-series-5: #9E2B25;
+  --theme-font-display: Georgia, serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

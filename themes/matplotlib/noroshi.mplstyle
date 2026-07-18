@@ -1,0 +1,22 @@
+# NOROSHI (DL-12) - Signal only what matters.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: FFFFFF
+savefig.facecolor: FFFFFF
+axes.facecolor: FFFFFF
+text.color: 0F172A
+axes.titlecolor: 0F172A
+axes.labelcolor: 475569
+axes.edgecolor: E2E8F0
+axes.linewidth: 1.0
+xtick.color: 475569
+ytick.color: 475569
+axes.grid: True
+axes.axisbelow: True
+grid.color: E2E8F0
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['D63A2F', '94A3B8', 'E2E8F0', '1F7A4D', 'B45309'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

@@ -1,0 +1,23 @@
+/* ATLAS (DL-09) - Always know where you are.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #F4EFE6;
+  --theme-panel: #EAE3D5;
+  --theme-ink: #2B3A42;
+  --theme-body: #4A5860;
+  --theme-hairline: #CDC3AE;
+  --theme-gridline: #E3DCCB;
+  --theme-primary: #0F766E;
+  --theme-muted: #B9AE9C;
+  --theme-positive: #2E6E4E;
+  --theme-negative: #C2410C;
+  --theme-water: #D7E4E8;
+  --theme-series-1: #0F766E;
+  --theme-series-2: #B9AE9C;
+  --theme-series-3: #CDC3AE;
+  --theme-series-4: #2E6E4E;
+  --theme-series-5: #C2410C;
+  --theme-series-6: #D7E4E8;
+  --theme-font-display: 'Segoe UI', Arial, sans-serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

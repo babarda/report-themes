@@ -1,0 +1,49 @@
+{
+  "background": "#FFFFFF",
+  "view": {
+    "stroke": "transparent"
+  },
+  "range": {
+    "category": [
+      "#1F3864",
+      "#A9BBD9",
+      "#8EAADB",
+      "#2E6E4E",
+      "#9E2B25"
+    ],
+    "ramp": [
+      "#FFFFFF",
+      "#1F3864"
+    ],
+    "heatmap": [
+      "#FFFFFF",
+      "#1F3864"
+    ],
+    "diverging": [
+      "#9E2B25",
+      "#FFFFFF",
+      "#2E6E4E"
+    ]
+  },
+  "axis": {
+    "gridColor": "#C9D6EE",
+    "domainColor": "#8EAADB",
+    "tickColor": "#8EAADB",
+    "labelColor": "#262626",
+    "titleColor": "#262626",
+    "labelFont": "Cambria, Georgia, serif",
+    "titleFont": "Cambria, Georgia, serif"
+  },
+  "legend": {
+    "labelColor": "#262626",
+    "titleColor": "#262626",
+    "labelFont": "Cambria, Georgia, serif",
+    "titleFont": "Cambria, Georgia, serif"
+  },
+  "title": {
+    "font": "Cambria, Georgia, serif",
+    "color": "#1F3864",
+    "fontSize": 16,
+    "anchor": "start"
+  }
+}

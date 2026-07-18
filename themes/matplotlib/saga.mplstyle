@@ -1,0 +1,22 @@
+# SAGA (DL-07) - Every report becomes history.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: FFFFFF
+savefig.facecolor: FFFFFF
+axes.facecolor: FFFFFF
+text.color: 111111
+axes.titlecolor: 111111
+axes.labelcolor: 2E2E2E
+axes.edgecolor: 111111
+axes.linewidth: 1.0
+xtick.color: 2E2E2E
+ytick.color: 2E2E2E
+axes.grid: True
+axes.axisbelow: True
+grid.color: E4E4E4
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['C0182B', 'B0B0B0', '111111', '2E2E2E'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

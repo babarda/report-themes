@@ -1,0 +1,22 @@
+# ABRID (DL-15) - Everything is connected.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: FFFFFF
+savefig.facecolor: FFFFFF
+axes.facecolor: FFFFFF
+text.color: 0E3A2C
+axes.titlecolor: 0E3A2C
+axes.labelcolor: 3E4C46
+axes.edgecolor: C9D2CC
+axes.linewidth: 1.0
+xtick.color: 3E4C46
+ytick.color: 3E4C46
+axes.grid: True
+axes.axisbelow: True
+grid.color: E5E7E2
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['197A56', 'A7C4B5', 'C9D2CC', '9E2B25'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

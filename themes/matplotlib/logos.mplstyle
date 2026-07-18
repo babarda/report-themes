@@ -1,0 +1,22 @@
+# LOGOS (DL-03) - Evidence before opinion.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: FDF4EA
+savefig.facecolor: FDF4EA
+axes.facecolor: FDF4EA
+text.color: 262A33
+axes.titlecolor: 262A33
+axes.labelcolor: 4A4E57
+axes.edgecolor: E8E0D4
+axes.linewidth: 1.0
+xtick.color: 4A4E57
+ytick.color: 4A4E57
+axes.grid: True
+axes.axisbelow: True
+grid.color: E8E0D4
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['9E2B25', 'B8B2A7', 'E8E0D4', '2E6E4E'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="46" viewBox="0 0 452 46">
+<rect width="452" height="46" fill="#FFFFFF"/>
+<rect x="0.5" y="0.5" width="451" height="45" fill="none" stroke="#64748B"/>
+<text x="12" y="21" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#0F172A">OBEYA</text>
+<text x="12" y="36" font-family="'Segoe UI',Arial,sans-serif" font-size="9" fill="#334155">DL-05</text>
+<rect x="168" y="8" width="30" height="30" fill="#C2410C" stroke="#64748B" stroke-width="0.5"><title>primary #C2410C</title></rect>
+<rect x="202" y="8" width="30" height="30" fill="#64748B" stroke="#64748B" stroke-width="0.5"><title>hairline #64748B</title></rect>
+<rect x="236" y="8" width="30" height="30" fill="#1F7A4D" stroke="#64748B" stroke-width="0.5"><title>positive #1F7A4D</title></rect>
+<rect x="270" y="8" width="30" height="30" fill="#B91C1C" stroke="#64748B" stroke-width="0.5"><title>negative #B91C1C</title></rect>
+<rect x="312" y="8" width="30" height="30" fill="#FFFFFF" stroke="#64748B" stroke-width="0.5"><title>background #FFFFFF</title></rect>
+<rect x="346" y="8" width="30" height="30" fill="#0F172A" stroke="#64748B" stroke-width="0.5"><title>ink #0F172A</title></rect>
+<rect x="380" y="8" width="30" height="30" fill="#334155" stroke="#64748B" stroke-width="0.5"><title>body #334155</title></rect>
+<rect x="414" y="8" width="30" height="30" fill="#CBD5E1" stroke="#64748B" stroke-width="0.5"><title>gridline #CBD5E1</title></rect>
+</svg>

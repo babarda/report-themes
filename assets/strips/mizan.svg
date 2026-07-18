@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="554" height="46" viewBox="0 0 554 46">
+<rect width="554" height="46" fill="#F7EFE3"/>
+<rect x="0.5" y="0.5" width="553" height="45" fill="none" stroke="#DCCFB6"/>
+<text x="12" y="21" font-family="'EB Garamond',Georgia,serif" font-size="15" font-weight="600" fill="#31261D">MIZAN</text>
+<text x="12" y="36" font-family="'Segoe UI',Arial,sans-serif" font-size="9" fill="#4E4237">DL-13</text>
+<rect x="168" y="8" width="30" height="30" fill="#C4572E" stroke="#DCCFB6" stroke-width="0.5"><title>primary #C4572E</title></rect>
+<rect x="202" y="8" width="30" height="30" fill="#C9BBA4" stroke="#DCCFB6" stroke-width="0.5"><title>muted #C9BBA4</title></rect>
+<rect x="236" y="8" width="30" height="30" fill="#DCCFB6" stroke="#DCCFB6" stroke-width="0.5"><title>hairline #DCCFB6</title></rect>
+<rect x="270" y="8" width="30" height="30" fill="#3D5A46" stroke="#DCCFB6" stroke-width="0.5"><title>positive #3D5A46</title></rect>
+<rect x="304" y="8" width="30" height="30" fill="#7A3B1E" stroke="#DCCFB6" stroke-width="0.5"><title>negative #7A3B1E</title></rect>
+<rect x="338" y="8" width="30" height="30" fill="#31486E" stroke="#DCCFB6" stroke-width="0.5"><title>indigo #31486E</title></rect>
+<rect x="380" y="8" width="30" height="30" fill="#F7EFE3" stroke="#DCCFB6" stroke-width="0.5"><title>background #F7EFE3</title></rect>
+<rect x="414" y="8" width="30" height="30" fill="#F1E5D3" stroke="#DCCFB6" stroke-width="0.5"><title>panel #F1E5D3</title></rect>
+<rect x="448" y="8" width="30" height="30" fill="#31261D" stroke="#DCCFB6" stroke-width="0.5"><title>ink #31261D</title></rect>
+<rect x="482" y="8" width="30" height="30" fill="#4E4237" stroke="#DCCFB6" stroke-width="0.5"><title>body #4E4237</title></rect>
+<rect x="516" y="8" width="30" height="30" fill="#E5D9C2" stroke="#DCCFB6" stroke-width="0.5"><title>gridline #E5D9C2</title></rect>
+</svg>

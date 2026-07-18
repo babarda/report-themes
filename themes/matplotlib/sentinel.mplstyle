@@ -1,0 +1,22 @@
+# SENTINEL (DL-08) - Watch without distraction.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: 101418
+savefig.facecolor: 101418
+axes.facecolor: 101418
+text.color: E6EDF3
+axes.titlecolor: E6EDF3
+axes.labelcolor: 9FB0BE
+axes.edgecolor: 2A323A
+axes.linewidth: 1.0
+xtick.color: 9FB0BE
+ytick.color: 9FB0BE
+axes.grid: True
+axes.axisbelow: True
+grid.color: 2A323A
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['F0B429', '5C6B78', '9FB0BE', '3FB68B', 'E5534B', '58A6FF'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

@@ -1,0 +1,19 @@
+/* SAGA (DL-07) - Every report becomes history.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-ink: #111111;
+  --theme-body: #2E2E2E;
+  --theme-hairline: #111111;
+  --theme-gridline: #E4E4E4;
+  --theme-primary: #C0182B;
+  --theme-muted: #B0B0B0;
+  --theme-positive: #2E2E2E;
+  --theme-negative: #C0182B;
+  --theme-series-1: #C0182B;
+  --theme-series-2: #B0B0B0;
+  --theme-series-3: #111111;
+  --theme-series-4: #2E2E2E;
+  --theme-font-display: Georgia, serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

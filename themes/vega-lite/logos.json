@@ -1,0 +1,48 @@
+{
+  "background": "#FDF4EA",
+  "view": {
+    "stroke": "transparent"
+  },
+  "range": {
+    "category": [
+      "#9E2B25",
+      "#B8B2A7",
+      "#E8E0D4",
+      "#2E6E4E"
+    ],
+    "ramp": [
+      "#FDF4EA",
+      "#9E2B25"
+    ],
+    "heatmap": [
+      "#FDF4EA",
+      "#9E2B25"
+    ],
+    "diverging": [
+      "#9E2B25",
+      "#FDF4EA",
+      "#2E6E4E"
+    ]
+  },
+  "axis": {
+    "gridColor": "#E8E0D4",
+    "domainColor": "#E8E0D4",
+    "tickColor": "#E8E0D4",
+    "labelColor": "#4A4E57",
+    "titleColor": "#4A4E57",
+    "labelFont": "'Segoe UI', Arial, sans-serif",
+    "titleFont": "'Segoe UI', Arial, sans-serif"
+  },
+  "legend": {
+    "labelColor": "#4A4E57",
+    "titleColor": "#4A4E57",
+    "labelFont": "'Segoe UI', Arial, sans-serif",
+    "titleFont": "'Segoe UI', Arial, sans-serif"
+  },
+  "title": {
+    "font": "'Oswald', 'Arial Narrow', Arial, sans-serif",
+    "color": "#262A33",
+    "fontSize": 16,
+    "anchor": "start"
+  }
+}

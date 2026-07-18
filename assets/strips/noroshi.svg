@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="46" viewBox="0 0 452 46">
+<rect width="452" height="46" fill="#FFFFFF"/>
+<rect x="0.5" y="0.5" width="451" height="45" fill="none" stroke="#E2E8F0"/>
+<text x="12" y="21" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#0F172A">NOROSHI</text>
+<text x="12" y="36" font-family="'Segoe UI',Arial,sans-serif" font-size="9" fill="#475569">DL-12</text>
+<rect x="168" y="8" width="30" height="30" fill="#D63A2F" stroke="#E2E8F0" stroke-width="0.5"><title>primary #D63A2F</title></rect>
+<rect x="202" y="8" width="30" height="30" fill="#94A3B8" stroke="#E2E8F0" stroke-width="0.5"><title>muted #94A3B8</title></rect>
+<rect x="236" y="8" width="30" height="30" fill="#E2E8F0" stroke="#E2E8F0" stroke-width="0.5"><title>hairline #E2E8F0</title></rect>
+<rect x="270" y="8" width="30" height="30" fill="#1F7A4D" stroke="#E2E8F0" stroke-width="0.5"><title>positive #1F7A4D</title></rect>
+<rect x="304" y="8" width="30" height="30" fill="#B45309" stroke="#E2E8F0" stroke-width="0.5"><title>warning #B45309</title></rect>
+<rect x="346" y="8" width="30" height="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.5"><title>background #FFFFFF</title></rect>
+<rect x="380" y="8" width="30" height="30" fill="#0F172A" stroke="#E2E8F0" stroke-width="0.5"><title>ink #0F172A</title></rect>
+<rect x="414" y="8" width="30" height="30" fill="#475569" stroke="#E2E8F0" stroke-width="0.5"><title>body #475569</title></rect>
+</svg>

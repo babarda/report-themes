@@ -1,0 +1,146 @@
+{
+  "name": "ATLAS",
+  "dataColors": [
+    "#0F766E",
+    "#B9AE9C",
+    "#CDC3AE",
+    "#2E6E4E",
+    "#C2410C",
+    "#D7E4E8"
+  ],
+  "foreground": "#2B3A42",
+  "background": "#F4EFE6",
+  "tableAccent": "#0F766E",
+  "good": "#2E6E4E",
+  "bad": "#C2410C",
+  "neutral": "#B9AE9C",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI",
+      "color": "#2B3A42",
+      "fontSize": 28
+    },
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#2B3A42",
+      "fontSize": 14
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "color": "#2B3A42",
+      "fontSize": 12
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#4A5860",
+      "fontSize": 10
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4EFE6"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#CDC3AE"
+              }
+            }
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#2B3A42"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "alignment": "left"
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#4A5860"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#4A5860"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#4A5860"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E3DCCB"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#4A5860"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#4A5860"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E3DCCB"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#4A5860"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4EFE6"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

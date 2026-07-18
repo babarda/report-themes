@@ -1,0 +1,22 @@
+/* SHILPA (DL-04) - Craft every detail.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FBFDFF;
+  --theme-panel: #EDF3F7;
+  --theme-ink: #143D59;
+  --theme-body: #33424E;
+  --theme-hairline: #C6D5E0;
+  --theme-gridline: #E7EEF4;
+  --theme-primary: #1B6E8F;
+  --theme-muted: #C6D5E0;
+  --theme-positive: #2E6E4E;
+  --theme-negative: #9E2B25;
+  --theme-warning: #B54708;
+  --theme-series-1: #1B6E8F;
+  --theme-series-2: #C6D5E0;
+  --theme-series-3: #2E6E4E;
+  --theme-series-4: #9E2B25;
+  --theme-series-5: #B54708;
+  --theme-font-display: 'Segoe UI', Arial, sans-serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

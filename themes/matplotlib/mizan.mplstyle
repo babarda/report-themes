@@ -1,0 +1,22 @@
+# MIZAN (DL-13) - Balance creates clarity.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: F7EFE3
+savefig.facecolor: F7EFE3
+axes.facecolor: F7EFE3
+text.color: 31261D
+axes.titlecolor: 31261D
+axes.labelcolor: 4E4237
+axes.edgecolor: DCCFB6
+axes.linewidth: 1.0
+xtick.color: 4E4237
+ytick.color: 4E4237
+axes.grid: True
+axes.axisbelow: True
+grid.color: E5D9C2
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['C4572E', 'C9BBA4', 'DCCFB6', '3D5A46', '7A3B1E', '31486E'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

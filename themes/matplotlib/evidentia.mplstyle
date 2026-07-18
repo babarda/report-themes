@@ -1,0 +1,22 @@
+# EVIDENTIA (DL-14) - Proof over persuasion.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: FFFFFF
+savefig.facecolor: FFFFFF
+axes.facecolor: FFFFFF
+text.color: 0B1F35
+axes.titlecolor: 0B1F35
+axes.labelcolor: 3C4A5A
+axes.edgecolor: C7D0D9
+axes.linewidth: 1.0
+xtick.color: 3C4A5A
+ytick.color: 3C4A5A
+axes.grid: True
+axes.axisbelow: True
+grid.color: E3E8ED
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['2251FF', 'A9B4C0', '6E7E8E', '2E6E4E', '9E2B25'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

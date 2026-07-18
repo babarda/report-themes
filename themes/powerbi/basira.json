@@ -1,0 +1,145 @@
+{
+  "name": "BASIRA",
+  "dataColors": [
+    "#F0B429",
+    "#8A9096",
+    "#3A3F44",
+    "#3FB68B",
+    "#E5534B"
+  ],
+  "foreground": "#FFFFFF",
+  "background": "#0B0B0B",
+  "tableAccent": "#F0B429",
+  "good": "#3FB68B",
+  "bad": "#E5534B",
+  "neutral": "#8A9096",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI",
+      "color": "#FFFFFF",
+      "fontSize": 28
+    },
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#FFFFFF",
+      "fontSize": 14
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "color": "#FFFFFF",
+      "fontSize": 12
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#D9D9D9",
+      "fontSize": 10
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0B0B0B"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#3A3F44"
+              }
+            }
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "alignment": "left"
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#D9D9D9"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#D9D9D9"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#D9D9D9"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#3A3F44"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#D9D9D9"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#D9D9D9"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#3A3F44"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#D9D9D9"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0B0B0B"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

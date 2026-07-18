@@ -1,0 +1,20 @@
+/* SUTRA (DL-11) - Complexity distilled.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-ink: #1F3864;
+  --theme-body: #262626;
+  --theme-hairline: #8EAADB;
+  --theme-gridline: #C9D6EE;
+  --theme-primary: #1F3864;
+  --theme-muted: #A9BBD9;
+  --theme-positive: #2E6E4E;
+  --theme-negative: #9E2B25;
+  --theme-series-1: #1F3864;
+  --theme-series-2: #A9BBD9;
+  --theme-series-3: #8EAADB;
+  --theme-series-4: #2E6E4E;
+  --theme-series-5: #9E2B25;
+  --theme-font-display: Cambria, Georgia, serif;
+  --theme-font-body: Cambria, Georgia, serif;
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="46" viewBox="0 0 384 46">
+<rect width="384" height="46" fill="#FFFFFF"/>
+<rect x="0.5" y="0.5" width="383" height="45" fill="none" stroke="#111111"/>
+<text x="12" y="21" font-family="Georgia,serif" font-size="15" font-weight="600" fill="#111111">SAGA</text>
+<text x="12" y="36" font-family="'Segoe UI',Arial,sans-serif" font-size="9" fill="#2E2E2E">DL-07</text>
+<rect x="168" y="8" width="30" height="30" fill="#C0182B" stroke="#111111" stroke-width="0.5"><title>primary #C0182B</title></rect>
+<rect x="202" y="8" width="30" height="30" fill="#B0B0B0" stroke="#111111" stroke-width="0.5"><title>muted #B0B0B0</title></rect>
+<rect x="236" y="8" width="30" height="30" fill="#111111" stroke="#111111" stroke-width="0.5"><title>ink #111111</title></rect>
+<rect x="270" y="8" width="30" height="30" fill="#2E2E2E" stroke="#111111" stroke-width="0.5"><title>body #2E2E2E</title></rect>
+<rect x="312" y="8" width="30" height="30" fill="#FFFFFF" stroke="#111111" stroke-width="0.5"><title>background #FFFFFF</title></rect>
+<rect x="346" y="8" width="30" height="30" fill="#E4E4E4" stroke="#111111" stroke-width="0.5"><title>gridline #E4E4E4</title></rect>
+</svg>

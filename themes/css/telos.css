@@ -1,0 +1,20 @@
+/* TELOS (DL-16) - Every page serves a purpose.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-ink: #1A1A1A;
+  --theme-body: #444444;
+  --theme-hairline: #D9D6D2;
+  --theme-gridline: #E8E6E2;
+  --theme-primary: #C4001A;
+  --theme-muted: #B5B1AB;
+  --theme-benchmark: #8C8880;
+  --theme-positive: #2E6E4E;
+  --theme-negative: #C4001A;
+  --theme-series-1: #C4001A;
+  --theme-series-2: #B5B1AB;
+  --theme-series-3: #8C8880;
+  --theme-series-4: #2E6E4E;
+  --theme-font-display: 'Segoe UI', Arial, sans-serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

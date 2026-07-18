@@ -1,0 +1,19 @@
+/* LOGOS (DL-03) - Evidence before opinion.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FDF4EA;
+  --theme-ink: #262A33;
+  --theme-body: #4A4E57;
+  --theme-hairline: #E8E0D4;
+  --theme-gridline: #E8E0D4;
+  --theme-primary: #9E2B25;
+  --theme-muted: #B8B2A7;
+  --theme-positive: #2E6E4E;
+  --theme-negative: #9E2B25;
+  --theme-series-1: #9E2B25;
+  --theme-series-2: #B8B2A7;
+  --theme-series-3: #E8E0D4;
+  --theme-series-4: #2E6E4E;
+  --theme-font-display: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

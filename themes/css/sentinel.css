@@ -1,0 +1,24 @@
+/* SENTINEL (DL-08) - Watch without distraction.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #101418;
+  --theme-panel: #1A2026;
+  --theme-ink: #E6EDF3;
+  --theme-body: #9FB0BE;
+  --theme-hairline: #2A323A;
+  --theme-gridline: #2A323A;
+  --theme-primary: #F0B429;
+  --theme-muted: #5C6B78;
+  --theme-benchmark: #9FB0BE;
+  --theme-positive: #3FB68B;
+  --theme-negative: #E5534B;
+  --theme-info: #58A6FF;
+  --theme-series-1: #F0B429;
+  --theme-series-2: #5C6B78;
+  --theme-series-3: #9FB0BE;
+  --theme-series-4: #3FB68B;
+  --theme-series-5: #E5534B;
+  --theme-series-6: #58A6FF;
+  --theme-font-display: 'Segoe UI', Arial, sans-serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

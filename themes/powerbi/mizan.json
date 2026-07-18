@@ -1,0 +1,146 @@
+{
+  "name": "MIZAN",
+  "dataColors": [
+    "#C4572E",
+    "#C9BBA4",
+    "#DCCFB6",
+    "#3D5A46",
+    "#7A3B1E",
+    "#31486E"
+  ],
+  "foreground": "#31261D",
+  "background": "#F7EFE3",
+  "tableAccent": "#C4572E",
+  "good": "#3D5A46",
+  "bad": "#7A3B1E",
+  "neutral": "#C9BBA4",
+  "textClasses": {
+    "callout": {
+      "fontFace": "EB Garamond",
+      "color": "#31261D",
+      "fontSize": 28
+    },
+    "title": {
+      "fontFace": "EB Garamond",
+      "color": "#31261D",
+      "fontSize": 14
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "color": "#31261D",
+      "fontSize": 12
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#4E4237",
+      "fontSize": 10
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F7EFE3"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#DCCFB6"
+              }
+            }
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#31261D"
+              }
+            },
+            "fontFamily": "EB Garamond",
+            "alignment": "left"
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#4E4237"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#4E4237"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#4E4237"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E5D9C2"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#4E4237"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#4E4237"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E5D9C2"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#4E4237"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F7EFE3"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# AGRAW (DL-01) - Lead with wisdom.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: FFFFFF
+savefig.facecolor: FFFFFF
+axes.facecolor: FFFFFF
+text.color: 1A1A1A
+axes.titlecolor: 1A1A1A
+axes.labelcolor: 3D3D3D
+axes.edgecolor: D8D5CE
+axes.linewidth: 1.0
+xtick.color: 3D3D3D
+ytick.color: 3D3D3D
+axes.grid: True
+axes.axisbelow: True
+grid.color: EFEDE8
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['008080', 'C9C6BF', 'D8D5CE', '2E6E4E', '8B1E1E'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

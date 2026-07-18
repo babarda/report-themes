@@ -1,0 +1,22 @@
+# BASIRA (DL-10) - Look deeper than sight.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: 0B0B0B
+savefig.facecolor: 0B0B0B
+axes.facecolor: 0B0B0B
+text.color: FFFFFF
+axes.titlecolor: FFFFFF
+axes.labelcolor: D9D9D9
+axes.edgecolor: 3A3F44
+axes.linewidth: 1.0
+xtick.color: D9D9D9
+ytick.color: D9D9D9
+axes.grid: True
+axes.axisbelow: True
+grid.color: 3A3F44
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['F0B429', '8A9096', '3A3F44', '3FB68B', 'E5534B'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

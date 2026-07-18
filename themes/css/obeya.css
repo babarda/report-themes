@@ -1,0 +1,19 @@
+/* OBEYA (DL-05) - See together. Decide together.
+   Generated from the Open Visualization Protocol v1.0 tokens. */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-ink: #0F172A;
+  --theme-body: #334155;
+  --theme-hairline: #64748B;
+  --theme-gridline: #CBD5E1;
+  --theme-primary: #C2410C;
+  --theme-muted: #64748B;
+  --theme-positive: #1F7A4D;
+  --theme-negative: #B91C1C;
+  --theme-series-1: #C2410C;
+  --theme-series-2: #64748B;
+  --theme-series-3: #1F7A4D;
+  --theme-series-4: #B91C1C;
+  --theme-font-display: 'Segoe UI', Arial, sans-serif;
+  --theme-font-body: 'Segoe UI', Arial, sans-serif;
+}

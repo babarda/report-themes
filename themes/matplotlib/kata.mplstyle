@@ -1,0 +1,22 @@
+# KATA (DL-02) - Perfect through repetition.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: FFFFFF
+savefig.facecolor: FFFFFF
+axes.facecolor: FFFFFF
+text.color: 222222
+axes.titlecolor: 222222
+axes.labelcolor: 555555
+axes.edgecolor: E2E8E8
+axes.linewidth: 1.0
+xtick.color: 555555
+ytick.color: 555555
+axes.grid: True
+axes.axisbelow: True
+grid.color: EAEAEA
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['008080', '005F5F', 'B7DCDC', 'AAAAAA', '339966', 'D63A2F', 'E08A00'])
+font.family: sans-serif
+font.sans-serif: Poppins, Segoe UI, DejaVu Sans
+legend.frameon: False

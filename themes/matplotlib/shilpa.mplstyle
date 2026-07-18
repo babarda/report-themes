@@ -1,0 +1,22 @@
+# SHILPA (DL-04) - Craft every detail.
+# Generated from the Open Visualization Protocol v1.0 tokens.
+figure.facecolor: FBFDFF
+savefig.facecolor: FBFDFF
+axes.facecolor: FBFDFF
+text.color: 143D59
+axes.titlecolor: 143D59
+axes.labelcolor: 33424E
+axes.edgecolor: C6D5E0
+axes.linewidth: 1.0
+xtick.color: 33424E
+ytick.color: 33424E
+axes.grid: True
+axes.axisbelow: True
+grid.color: E7EEF4
+grid.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['1B6E8F', 'C6D5E0', '2E6E4E', '9E2B25', 'B54708'])
+font.family: sans-serif
+font.sans-serif: Segoe UI, Arial, DejaVu Sans
+legend.frameon: False

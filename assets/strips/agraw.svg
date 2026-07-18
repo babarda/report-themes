@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="46" viewBox="0 0 520 46">
+<rect width="520" height="46" fill="#FFFFFF"/>
+<rect x="0.5" y="0.5" width="519" height="45" fill="none" stroke="#D8D5CE"/>
+<text x="12" y="21" font-family="'EB Garamond',Georgia,serif" font-size="15" font-weight="600" fill="#1A1A1A">AGRAW</text>
+<text x="12" y="36" font-family="'Segoe UI',Arial,sans-serif" font-size="9" fill="#3D3D3D">DL-01</text>
+<rect x="168" y="8" width="30" height="30" fill="#008080" stroke="#D8D5CE" stroke-width="0.5"><title>primary #008080</title></rect>
+<rect x="202" y="8" width="30" height="30" fill="#C9C6BF" stroke="#D8D5CE" stroke-width="0.5"><title>muted #C9C6BF</title></rect>
+<rect x="236" y="8" width="30" height="30" fill="#D8D5CE" stroke="#D8D5CE" stroke-width="0.5"><title>hairline #D8D5CE</title></rect>
+<rect x="270" y="8" width="30" height="30" fill="#2E6E4E" stroke="#D8D5CE" stroke-width="0.5"><title>positive #2E6E4E</title></rect>
+<rect x="304" y="8" width="30" height="30" fill="#8B1E1E" stroke="#D8D5CE" stroke-width="0.5"><title>negative #8B1E1E</title></rect>
+<rect x="346" y="8" width="30" height="30" fill="#FFFFFF" stroke="#D8D5CE" stroke-width="0.5"><title>background #FFFFFF</title></rect>
+<rect x="380" y="8" width="30" height="30" fill="#FAFAF7" stroke="#D8D5CE" stroke-width="0.5"><title>panel #FAFAF7</title></rect>
+<rect x="414" y="8" width="30" height="30" fill="#1A1A1A" stroke="#D8D5CE" stroke-width="0.5"><title>ink #1A1A1A</title></rect>
+<rect x="448" y="8" width="30" height="30" fill="#3D3D3D" stroke="#D8D5CE" stroke-width="0.5"><title>body #3D3D3D</title></rect>
+<rect x="482" y="8" width="30" height="30" fill="#EFEDE8" stroke="#D8D5CE" stroke-width="0.5"><title>gridline #EFEDE8</title></rect>
+</svg>
